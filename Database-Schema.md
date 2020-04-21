@@ -13,7 +13,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-### `Orders`
+### `Carts`
 | column_name         | data type     |       details                  |
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
@@ -39,3 +39,15 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
+
+### `Menus`
+| column_name         | data type     |       details                  |
+| :-------------      |:-------------:| :-----                         |
+| `id`                | integer       | not null, primary key          |
+| `body`              | string        | not null                       |
+| `restaurant_id`     | integer       | not null, indexed, foreign key |  
+| `created_at`        | datetime      | not null                       |  
+| `updated_at`        | datetime      | not null                       |
+
++ `restaurant_id` references `restaurants`
++ index on `restaurant_id`
