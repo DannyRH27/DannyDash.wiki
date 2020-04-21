@@ -37,7 +37,6 @@
 | `id`                | integer       | not null, primary key     |
 | `name `             | string        | not null, indexed, unique |
 | `description`       | text          |                           |  
-| `category_id`       | integer       | not null                  |
 | `address`           | text          | not null, indexed, unique |
 | `status`            | ENUM          | not null                  |
 | `coordinate`        | point         | not null, indexed         |
