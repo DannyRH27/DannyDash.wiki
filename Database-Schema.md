@@ -24,7 +24,6 @@
 
 + `customer_id` references `users`
 + index on `customer_id`
-+ index on `session_token, unique: true`
 
 ### `Restaurants`
 | column_name         | data type     |       details             |
