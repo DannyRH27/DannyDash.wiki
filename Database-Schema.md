@@ -1,4 +1,4 @@
-### `**Users**`
+### **`Users`**
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
