@@ -1,0 +1,1 @@
+Components: Root, App ---> NavBar, Main, Footer
