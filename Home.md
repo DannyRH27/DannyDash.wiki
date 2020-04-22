@@ -1,6 +1,6 @@
 Welcome to the StoreSprint wiki! StoreSprint Design Documents:
 
-[Backend Routes](https://github.com/DannyRH27/StoreSprint/wiki/Backend-Routes)
+**[Backend Routes](https://github.com/DannyRH27/StoreSprint/wiki/Backend-Routes)**
 
 [Database Schema](https://github.com/DannyRH27/StoreSprint/wiki/Database-Schema)
 
