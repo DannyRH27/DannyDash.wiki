@@ -1,4 +1,4 @@
-### **`Users`**
+### **`users`**
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
@@ -13,7 +13,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-### `Carts`
+### `carts`
 | column_name         | data type     |       details                  |
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
@@ -31,7 +31,7 @@
 + `status` could be `pending, completed, or cancelled`
 
 
-### `Restaurants`
+### `restaurants`
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
@@ -46,7 +46,7 @@
 + index on `name`
 + status could be `created, active, inactive`
 
-### `Menus`
+### `menus`
 | column_name         | data type     |       details                  |
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
@@ -61,7 +61,7 @@
 + `restaurant_id` references `restaurants`
 + index on `restaurant_id`
 
-### `Menu Items`
+### `menu_items`
 | column_name         | data type     |       details                  |
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
@@ -76,7 +76,7 @@
 + index on `[menu_id, rank] unique: true`
 
 
-### `Items`
+### `items`
 | column_name         | data type     |       details                  |
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
@@ -88,7 +88,7 @@
 
 + index on `[restaurant_id, name] unique: true`
 
-### `Categories`
+### `categories`
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
@@ -98,7 +98,7 @@
 
 + index on `category_title unique: true`
 
-### `Restaurant Categories`
+### `restaurant_categories`
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
@@ -110,7 +110,7 @@
 + index on `[:restaurant_id, category_id], unique: true`
 + index on `[:category_id, :restaurant_id]`
 
-### `Reviews`
+### `reviews`
 | column_name         | data type     |       details                   |
 | :-------------      |:-------------:| :-----                          |
 | `id`                | integer       | not null, primary key           |
