@@ -1,4 +1,4 @@
-Welcome to the StoreSprint wiki! StoreSprint Design Documents:
+# **Welcome to the StoreSprint wiki! StoreSprint Design Documents:**
 
 ## **1. [Backend Routes](https://github.com/DannyRH27/StoreSprint/wiki/Backend-Routes)**
 
