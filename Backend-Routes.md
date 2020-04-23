@@ -17,4 +17,21 @@
 ### `stores`
 
 + `GET /api/stores` index of stores
-+ `GET /api/stores/:id` return a store
++ `GET /api/stores/:id` return store
+
+### `carts`
+
++ `GET /api/cart/` return user's cart
++ `POST /api/cart/` create user's cart
++ `PATCH /api/cart/` update user's cart
++ `DELETE /api/cart/` delete user's cart
+
+### `items`
+
++ `GET /api/
+
+
+### `reviews`
+
++ `GET /api/store/reviews/` return store's reviews
+
