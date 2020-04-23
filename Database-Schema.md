@@ -13,6 +13,22 @@
 + index on `:email, unique: true`
 + index on `:session_token, unique: true`
 
+### `stores`
+| column_name         | data type     |       details             |
+| :-------------      |:-------------:| :-----                    |
+| `id`                | integer       | not null, primary key     |
+| `name`              | string        | not null, indexed, unique |
+| `hours`             | text          |                           |  
+| `description`       | text          |                           |  
+| `address`           | text          | not null                  |
+| `status`            | ENUM          | not null                  |
+| `coordinate`        | point         | not null, indexed         |
+| `created_at`        | datetime      | not null                  |  
+| `updated_at`        | datetime      | not null                  |
+
++ index on `:name`
++ `:status` could be `created, active, inactive`
+
 ### `carts`
 | column_name         | data type     |       details                  |
 | :-------------      |:-------------:| :-----                         |
@@ -29,23 +45,6 @@
 + index on `:store_id`
 + index on `:customer_id`
 + `:status` could be `pending, completed, or cancelled`
-
-
-### `stores`
-| column_name         | data type     |       details             |
-| :-------------      |:-------------:| :-----                    |
-| `id`                | integer       | not null, primary key     |
-| `name`              | string        | not null, indexed, unique |
-| `hours`             | text          |                           |  
-| `description`       | text          |                           |  
-| `address`           | text          | not null                  |
-| `status`            | ENUM          | not null                  |
-| `coordinate`        | point         | not null, indexed         |
-| `created_at`        | datetime      | not null                  |  
-| `updated_at`        | datetime      | not null                  |
-
-+ index on `:name`
-+ `:status` could be `created, active, inactive`
 
 ### `menus`
 | column_name         | data type     |       details                  |
