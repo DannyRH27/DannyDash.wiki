@@ -1,1 +1,3 @@
-Backend HTML/API Routes
+### HTML
+
+`GET /StaticPagesController#root`
