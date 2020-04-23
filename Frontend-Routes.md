@@ -6,6 +6,12 @@
   * App
     * NavBar
     * Main Component
+    * Footer
+
+### Frontend Routes
+
++ /
+  * /Homepage (Store Index)
+    * Category
 
 
-Components: Root, App ---> NavBar, Main, Footer
