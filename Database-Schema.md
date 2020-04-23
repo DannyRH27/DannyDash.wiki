@@ -18,9 +18,9 @@
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
 | `name`              | string        | not null, indexed, unique |
-| `hours`             | text          |                           |  
-| `description`       | text          |                           |  
 | `address`           | text          | not null                  |
+| `hours`             | text[]        | not null                  |  
+| `description`       | text          |                           |  
 | `status`            | ENUM          | not null                  |
 | `coordinate`        | point         | not null, indexed         |
 | `created_at`        | datetime      | not null                  |  
