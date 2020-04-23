@@ -4,4 +4,4 @@
 
 ### API
 
-..*`GET /api/users/:id` retriever user information
+..* `GET /api/users/:id` retriever user information
