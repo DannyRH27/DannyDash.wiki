@@ -108,21 +108,21 @@
 | `updated_at`        | datetime      | not null                  |
 
 + index on `[:store_id, :category_id], unique: true`
-+ index on `[:category_id, :restaurant_id]`
++ index on `[:category_id, :store_id]`
 
 ### `reviews`
 | column_name         | data type     |       details                   |
 | :-------------      |:-------------:| :-----                          |
 | `id`                | integer       | not null, primary key           |
 | `user_id`           | integer       | not null, indexed, foreign key  |
-| `restaurant_id`     | integer       | not null, indexed, foreign key  |
+| `store_id`          | integer       | not null, indexed, foreign key  |
 | `rating`            | integer       | not null, indexed               |
 | `content`           | text          |                                 |
 | `created_at`        | datetime      | not null, indexed               |  
 | `updated_at`        | datetime      | not null                        |
 
-+ index on `[:user_id, :restaurant_id]`
++ index on `[:user_id, :store_id]`
 + index on `:user_id`
-+ index on `:restaurant_id`
++ index on `:store_id`
 + index on `:rating`
 + index on `:created_at`
