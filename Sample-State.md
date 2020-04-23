@@ -24,9 +24,7 @@
        address: '2700 24th St, San Francisco, CA 94110',
        hours: 'LUNCH Monday - Friday 11:30AM - 2:30PM, DINNER Monday - Wednesday 5:30PM-10:00PM, Thursday 5:30PM- 
        11:00PM, Friday & Saturday 5:00PM-11:30PM, Sunday 5:00PM-10:00PM',
-       description: 'Masaharu Morimoto’s serene oasis sets an ambitious standard for modern Japanese cooking. The 
-       world-renowned chef showcases his exhilarating interpretations in a breathtaking space built as a respite 
-       from non-stop New York City.',
+       description: 'Humble eatery serving traditional Chinese cuisine.',
        status: active
      }
    },
