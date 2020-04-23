@@ -5,7 +5,7 @@
 ---
 ### [Sample State](https://github.com/DannyRH27/StoreSprint/wiki/Sample-State)
 ---
-### [Frontend Routes](https://github.com/DannyRH27/StoreSprint/wiki/Frontend-Routes)
----
 ### [Backend Routes](https://github.com/DannyRH27/StoreSprint/wiki/Backend-Routes)
+---
+### [Frontend Routes](https://github.com/DannyRH27/StoreSprint/wiki/Frontend-Routes)
 ---
