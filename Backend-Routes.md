@@ -26,12 +26,9 @@
 + `PATCH /api/cart/` update user's cart
 + `DELETE /api/cart/` delete user's cart
 
-### `items`
-
-+ `GET /api/
-
-
 ### `reviews`
 
 + `GET /api/store/reviews/` return store's reviews
+
+Need to figure out reviews
 
