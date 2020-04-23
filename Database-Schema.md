@@ -36,6 +36,7 @@
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
 | `name`              | string        | not null, indexed, unique |
+| `hours`             | text          |                           |  
 | `description`       | text          |                           |  
 | `address`           | text          | not null                  |
 | `status`            | ENUM          | not null                  |
