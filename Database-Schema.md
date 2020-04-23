@@ -9,9 +9,9 @@
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
-+ index on `username, unique: true`
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
++ index on `:username, unique: true`
++ index on `:email, unique: true`
++ index on `:session_token, unique: true`
 
 ### `carts`
 | column_name         | data type     |       details                  |
@@ -20,22 +20,22 @@
 | `contents`          | json          | not null                       |
 | `status`            | ENUM          | not null                       |
 | `customer_id`       | integer       | not null, indexed, foreign key |
-| `restaurant_id`     | integer       | not null, indexed, foreign key |    
+| `store_id`          | integer       | not null, indexed, foreign key |    
 | `created_at`        | datetime      | not null                       |  
 | `updated_at`        | datetime      | not null                       |
 
-+ `customer_id` references `users`
-+ `restaurant_id` references `restaurants`
-+ index on `restaurant_id`
-+ index on `customer_id`
-+ `status` could be `pending, completed, or cancelled`
++ `:customer_id` references `users`
++ `:store_id` references `restaurants`
++ index on `:store_id`
++ index on `:customer_id`
++ `:status` could be `pending, completed, or cancelled`
 
 
-### `restaurants`
+### `stores`
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
-| `name`             | string        | not null, indexed, unique |
+| `name`              | string        | not null, indexed, unique |
 | `description`       | text          |                           |  
 | `address`           | text          | not null                  |
 | `status`            | ENUM          | not null                  |
@@ -43,8 +43,8 @@
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
-+ index on `name`
-+ status could be `created, active, inactive`
++ index on `:name`
++ `:status` could be `created, active, inactive`
 
 ### `menus`
 | column_name         | data type     |       details                  |
@@ -53,13 +53,13 @@
 | `title`             | string        | not null                       |
 | `items`              | json          | not null                       |
 | `rank`              | integer       | not null                       |
-| `restaurant_id`     | integer       | not null, indexed, foreign key |
+| `store_id`     | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-+ index on `[restaurant_id, rank]`
-+ `restaurant_id` references `restaurants`
-+ index on `restaurant_id`
++ index on `[:store_id, :rank]`
++ `:store_id` references `restaurants`
++ index on `:store_id`
 
 ### `menu_items`
 | column_name         | data type     |       details                  |
@@ -68,12 +68,12 @@
 | `menu_id`           | integer       | not null, foreign key          |
 | `item_id`           | integer       | not null, foreign key          |
 | `rank`              | integer       | not null                       |
-| `restaurant_id`     | integer       | not null, indexed, foreign key |
+| `store_id`     | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-+ index on `[menu_id, item_id] unique: true`
-+ index on `[menu_id, rank] unique: true`
++ index on `[:menu_id, :item_id] unique: true`
++ index on `[:menu_id, :rank] unique: true`
 
 
 ### `items`
@@ -82,11 +82,11 @@
 | `id`                | integer       | not null, primary key          |
 | `name`              | string        | not null, indexed              |
 | `price`             | float         | not null                       |
-| `restaurant_id`     | integer       | not null, indexed, foreign key |
+| `store_id`          | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |  
 | `updated_at`        | datetime      | not null                       |
 
-+ index on `[restaurant_id, name] unique: true`
++ index on `[:store_id, :name] unique: true`
 
 ### `categories`
 | column_name         | data type     |       details             |
@@ -96,18 +96,18 @@
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
-+ index on `category_title unique: true`
++ index on `:category_title unique: true`
 
-### `restaurant_categories`
+### `store_categories`
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
-| `restaurant_id`     | string        | not null, indexed, unique |
+| `store_id`          | string        | not null, indexed, unique |
 | `category_id`       | string        | not null, indexed, unique |
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
-+ index on `[:restaurant_id, category_id], unique: true`
++ index on `[:store_id, :category_id], unique: true`
 + index on `[:category_id, :restaurant_id]`
 
 ### `reviews`
@@ -121,8 +121,8 @@
 | `created_at`        | datetime      | not null, indexed               |  
 | `updated_at`        | datetime      | not null                        |
 
-+ index on `[user_id, restaurant_id]`
-+ index on `user_id`
-+ index on `restaurant_id`
-+ index on `rating`
-+ index on `created_at`
++ index on `[:user_id, :restaurant_id]`
++ index on `:user_id`
++ index on `:restaurant_id`
++ index on `:rating`
++ index on `:created_at`
