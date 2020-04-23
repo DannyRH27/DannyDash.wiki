@@ -1,7 +1,7 @@
 ### HTML
 
-`GET /StaticPagesController#root`
++ `GET /StaticPagesController#root`
 
 ### API
 
-+`GET /api/users/:id` retriever user information
++ `GET /api/users/:id` retriever user information
