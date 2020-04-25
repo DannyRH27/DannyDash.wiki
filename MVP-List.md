@@ -1,4 +1,4 @@
-# StoreSprint, a DoorDash clone, is an on-demand prepared food delivery service.
+# DannyDash, a superior version of DoorDash, is an on-demand prepared food delivery service.
 ## 1. Heroku Hosting
 ## 2. Users
 - [ ] Users can sign up, sign in, and logout.
