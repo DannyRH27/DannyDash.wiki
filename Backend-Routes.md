@@ -28,7 +28,7 @@
 
 ### `reviews`
 
-+ `GET /api/store/reviews/` return store's reviews
++ `GET /api/store/:store_id/reviews/` return store's reviews
 
 Need to figure out reviews
 
