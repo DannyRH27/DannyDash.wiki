@@ -1,18 +1,65 @@
 ## Frontend Routes
 
 ### Components
-
-+ Root
-  * App
-    * NavBar
-    * Main Component
-    * Footer
+Our components are organized as follows:
+* `Root`
+  * `App`
+    * `NavBar`
+    * `SideBar`
+    * `Main Component`
+    * `CartSideBar`
+    * `Footer`
 
 ### Frontend Routes
+* `/`
+  
+  ### (No Address given)
+  * `AddressEntryBar`
+  * `LocalFavoritesIndex`
+  * `FrontPage`
 
-+ /
-  * /Homepage (Store Index)
-    * Category
+  ### (Address entered)
 
-+ /
+  * `CategoryIndexSlideBar`
+  * `StoreIndex`
+  * `CategoryIndex`
+
+* `/stores-near-me`
+  * `AddressEntryBar
+  * `StoreIndex
+
+* `/login`
+  * `SessionForm`
+
+* `/signup`
+  * `SessionForm`
+
+* `/store/:storeId`
+  * `StoreShow`
+  * `MenuIndex`
+    * `MenuNavBar`
+    * `Menu`
+      * `MenuItem`
+
+* `/store/:storeId/reviews`
+  * `ReviewIndex`
+  
+* `store/:storeId/review/new`
+  * `ReviewForm`
+
+* `store/:storeId/review/edit`
+  * `ReviewForm`
+
+* `/user/checkout/:cartId`
+  * `CheckoutShow`
+  * `Cart`
+    * `CartItem`
+
+
+
+  
+  
+ 
+  
+
 
