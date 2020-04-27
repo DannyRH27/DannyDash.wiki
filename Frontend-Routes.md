@@ -25,8 +25,8 @@ Our components are organized as follows:
   * `CategoryIndex`
 
 * `/stores-near-me`
-  * `AddressEntryBar
-  * `StoreIndex
+  * `AddressEntryBar`
+  * `StoreIndex`
 
 * `/login`
   * `SessionForm`
