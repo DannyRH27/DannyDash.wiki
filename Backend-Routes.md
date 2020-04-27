@@ -30,5 +30,3 @@
 
 + `GET /api/store/:store_id/reviews/` return store's reviews
 
-Need to figure out reviews
-
