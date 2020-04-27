@@ -36,10 +36,10 @@ Our components are organized as follows:
   * `StoreIndex`
 
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 
 * `/signup`
-  * `SessionForm`
+  * `SignupForm`
 
 * `/store/:storeId`
   * `StoreShow`
