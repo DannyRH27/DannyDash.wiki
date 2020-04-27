@@ -6,8 +6,9 @@
 
 ### `users`
 
-+ `GET /api/users/:id` retriever user information
++ `GET /api/users/:id` retrieve specific user information 
 + `POST /api/users` create a new user
++ `PATCH /api/users/:id` update specific user information
 
 ### `session`
 
@@ -17,7 +18,7 @@
 ### `stores`
 
 + `GET /api/stores` index of stores
-+ `GET /api/stores/:id` return store
++ `GET /api/stores/:id` retrieve specific store information
 
 ### `carts`
 
@@ -28,5 +29,7 @@
 
 ### `reviews`
 
++ `GET /api/reviews/` return index of user's reviews
 + `GET /api/store/:store_id/reviews/` return store's reviews
+
 
