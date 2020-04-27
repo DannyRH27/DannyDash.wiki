@@ -25,7 +25,14 @@ Our components are organized as follows:
   * `CategoryIndex`
 
 * `/stores-near-me`
+
+  ### (No Address given)
+
   * `AddressEntryBar`
+  * `StoreIndex`
+
+  ### (Address entered)
+  
   * `StoreIndex`
 
 * `/login`
