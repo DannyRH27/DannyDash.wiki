@@ -30,8 +30,8 @@
 ### `reviews`
 
 + `GET /api/store/:store_id/reviews/` return store's reviews
-+ `GET /api/store/:store_id/reviews/` create store review
-+ `GET /api/store/:store_id/reviews/:review_id` update store review
-+ `GET /api/store/:store_id/reviews/:review_id` delete store review
++ `POST /api/store/:store_id/reviews/` create store review
++ `PATCH /api/store/:store_id/reviews/:review_id` update store review
++ `DELETE /api/store/:store_id/reviews/:review_id` delete store review
 
 
