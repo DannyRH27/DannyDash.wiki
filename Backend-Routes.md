@@ -10,6 +10,12 @@
 + `POST /api/users` create a new user
 + `PATCH /api/users/:id` update specific user information
 
+### `carts`
++ `GET /api/users/:user_id/:carts/:cart_id` retrieve user's cart
++ `POST /api/users/:user_id/carts/` create user's cart
++ `PATCH /api/users/:user_id/carts/:cart_id` update user's cart
++ `DELETE /api/users/:user_id/carts/:cart_id/` delete user's cart
+
 ### `session`
 
 + `POST /api/session/` create new session
