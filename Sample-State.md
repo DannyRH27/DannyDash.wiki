@@ -5,7 +5,8 @@
        id: 1,
        fname: Danny,
        lname: Huang,
-       email: 'drh@gmail.com'
+       email: 'drh@gmail.com',
+       address: 1234 Cool St., San Francisco 94110
      },
      2: {
        id: 2,
