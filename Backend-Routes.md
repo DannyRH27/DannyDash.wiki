@@ -26,13 +26,6 @@
 + `GET /api/stores` return relevant stores (filtered by data/params)
 + `GET /api/stores/:id` retrieve specific store information
 
-### `carts`
-
-+ `GET /api/cart/` return user's cart
-+ `POST /api/cart/` create user's cart
-+ `PATCH /api/cart/` update user's cart
-+ `DELETE /api/cart/` delete user's cart
-
 ### `reviews`
 
 + `GET /api/store/:store_id/reviews/` return store's reviews
