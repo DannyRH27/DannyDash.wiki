@@ -28,7 +28,8 @@
        hours: 'LUNCH Monday - Friday 11:30AM - 2:30PM, DINNER Monday - Wednesday 5:30PM-10:00PM, Thursday 5:30PM- 
        11:00PM, Friday & Saturday 5:00PM-11:30PM, Sunday 5:00PM-10:00PM',
        description: 'Humble eatery serving traditional Chinese cuisine.',
-       status: active
+       status: active,
+       coordinate: (37.780079, -122.420158)
      }
    },
    carts: { 
