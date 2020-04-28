@@ -1,34 +1,5 @@
 ```javascript {
  entities: {
-   users: {
-     1: {
-       id: 1,
-       fname: Danny,
-       lname: Huang,
-       email: 'drh@gmail.com',
-       country: '+1(US)'
-       phone_number: '8581239424'
-       address: 1234 Cool St., San Francisco 94110
-     },
-     2: {
-       id: 2,
-       fname: Glen,
-       lname: Park,
-       email: 'gpark@gmail.com',
-       country: '+1(US),
-       phone_number: '9494238483',
-       address: 4321 Cool St., San Francisco 94110
-     },
-     3: {
-       id: 3,
-       fname: TJ,
-       lname: McCabe,
-       email: 'tjmcC@gmail.com',
-       country: '+1(US),
-       phone_number: '4089283231',
-       address: 9876 Cool St., San Francisco 94110
-     }
-   },
    stores: {
      1: {
        id: 1,
@@ -102,6 +73,14 @@
   },
 
   session: {
-  currentUserId: 1
+      currentUser: {
+        id: 2,
+        fname: 'Glen',
+        lname: 'Park',
+        email: 'gpark@gmail.com',
+        country: '+1(US)',
+        phone_number: '9494238483',
+        address: '4321 Cool St., San Francisco 94110'
+     },
   }
 }
