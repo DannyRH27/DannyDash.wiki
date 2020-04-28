@@ -3,17 +3,20 @@
    users: {
      1: {
        id: 1,
-       username: dannyRH27,
+       fname: Danny,
+       lname: Huang,
        email: 'drh@gmail.com'
      },
      2: {
        id: 2,
-       username: codingGod88,
+       fname: Glen,
+       lname: Park,
        email: 'gpark@gmail.com'
      },
      3: {
        id: 3,
-       username: texasForever29,
+       fname: TJ,
+       lname: McCabe,
        email: 'tjmcC@gmail.com'
      }
    },
