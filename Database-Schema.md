@@ -5,7 +5,8 @@
 | `fname`             | string        | not null                  |
 | `lname`             | string        | not null                  |
 | `email`             | string        | not null, indexed, unique | 
-| `country`           | string        | not null                  |   
+| `country`           | string        | not null                  |
+| `address`           | string        | indexed, unique           |    
 | `phone_number`      | string        | not null, indexed, unique |  
 | `password_digest`   | string        | not null                  |
 | `session_token`     | string        | not null, indexed, unique |
