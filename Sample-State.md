@@ -6,6 +6,7 @@
        fname: Danny,
        lname: Huang,
        email: 'drh@gmail.com',
+       country: '+1(US)'
        phone_number: '8581239424'
        address: 1234 Cool St., San Francisco 94110
      },
@@ -14,6 +15,7 @@
        fname: Glen,
        lname: Park,
        email: 'gpark@gmail.com',
+       country: '+1(US),
        phone_number: '9494238483',
        address: 4321 Cool St., San Francisco 94110
      },
@@ -21,7 +23,8 @@
        id: 3,
        fname: TJ,
        lname: McCabe,
-       email: 'tjmcC@gmail.com'
+       email: 'tjmcC@gmail.com',
+       country: '+1(US),
        phone_number: '4089283231',
        address: 9876 Cool St., San Francisco 94110
      }
