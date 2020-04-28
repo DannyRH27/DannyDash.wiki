@@ -2,14 +2,14 @@
 | column_name         | data type     |       details             |
 | :-------------      |:-------------:| :-----                    |
 | `id`                | integer       | not null, primary key     |
-| `username`          | string        | not null, indexed, unique |
+| `fname`             | string        | not null                  |
+| `lname`             | string        | not null                  |
 | `email`             | string        | not null, indexed, unique |  
 | `password_digest`   | string        | not null                  |
 | `session_token`     | string        | not null, indexed, unique |
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
-+ index on `:username, unique: true`
 + index on `:email, unique: true`
 + index on `:session_token, unique: true`
 
@@ -58,7 +58,7 @@
 | `updated_at`        | datetime      | not null                       |
 
 + index on `[:store_id, :rank]`
-+ `:store_id` references `restaurants`
++ `:store_id` references `stores`
 + index on `:store_id`
 
 ### `menu_items`
@@ -68,7 +68,7 @@
 | `menu_id`           | integer       | not null, foreign key          |
 | `item_id`           | integer       | not null, foreign key          |
 | `rank`              | integer       | not null                       |
-| `store_id`     | integer       | not null, indexed, foreign key |
+| `store_id`          | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
