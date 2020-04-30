@@ -63,22 +63,18 @@
      }
    }
   },
-
   ui: {
   loading: true/false
   },
-
   errors: {
       login: ["Unable to log in with provided credentials."],
   },
-
   session: {
       currentUser: {
         id: 2,
         fname: 'Glen',
         lname: 'Park',
         email: 'gpark@gmail.com',
-        country: '+1(US)',
         phone_number: '9494238483',
         address: '4321 Cool St., San Francisco 94110'
      },
