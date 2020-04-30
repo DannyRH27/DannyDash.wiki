@@ -23,7 +23,7 @@
        status: pending,
        customerId: 1,
        storeId: 1
-       body: 'It's my restaurant, food is perfect!  However, I might have to fire some waiters...'
+       body: 'It is my restaurant, food is perfect!  However, I might have to fire some waiters...'
      }
    },
    menus: {
