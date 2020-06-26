@@ -1,4 +1,5 @@
-# DannyDash, a superior version of DoorDash, is an on-demand prepared food delivery service.
+# DannyDash is an on-demand prepared food delivery service that estimates the amount of time it will take for Danny to delivery food to you by walking.
+
 ## 1. Heroku Hosting
 ## 2. Users
 - [ ] Users can sign up, sign in, edit user info, and logout.
