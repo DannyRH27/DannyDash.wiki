@@ -4,6 +4,7 @@
 Our components are organized as follows:
 * `Root`
   * `App`
+    * `Modal`
     * `NavBar`
     * `SideBar`
     * `Main Component`
@@ -12,7 +13,7 @@ Our components are organized as follows:
 
 ### Frontend Routes
 * `/`
-  
+  * `SearchBar`
   ### (No Address given)
   * `AddressEntryBar`
   * `LocalFavoritesIndex`
@@ -20,20 +21,14 @@ Our components are organized as follows:
 
   ### (Address entered)
 
-  * `CategoryIndexSlideBar`
   * `StoreIndex`
-  * `CategoryIndex`
-
-* `/stores-near-me`
-
-  ### (No Address given)
-
-  * `AddressEntryBar`
-  * `StoreIndex`
+  * `FilterIndex`
+    * `FilterIndexItem`
 
   ### (Address entered)
   
   * `StoreIndex`
+    * `StoreIndexItem`
 
 * `/login`
   * `SessionForm`
@@ -41,27 +36,35 @@ Our components are organized as follows:
 * `/signup`
   * `SessionForm`
 
+* `/home`
+  * `StoreIndex`
+
 * `/store/:storeId`
   * `StoreShow`
   * `MenuIndex`
-    * `MenuNavBar`
     * `Menu`
       * `MenuItem`
 
-* `/store/:storeId/reviews`
-  * `ReviewIndex`
-  
-* `store/:storeId/review/new`
-  * `ReviewForm`
+* `/checkout`
+  * `CheckoutIndex`
+  * `CheckoutSideBar`
 
-* `store/:storeId/review/edit`
-  * `ReviewForm`
+* `/orders`
+  * `OrderIndex`
 
-* `/user/checkout/:cartId`
-  * `CheckoutShow`
-  * `Cart`
-    * `CartItem`
+* `/orders/:orderId`
+  * `OrderShow`
 
+* `/users/:userId`
+  * `UserShow`
+
+* `/filters/:filter`
+  * `StoreIndex`
+    * `StoreIndexItem
+
+* `/search/:fragment`
+  * `StoreIndex`
+    * `StoreIndexItem
 
 
   
