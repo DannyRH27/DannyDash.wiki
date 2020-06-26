@@ -5,10 +5,15 @@
 | `fname`             | string        | not null                  |
 | `lname`             | string        | not null                  |
 | `email`             | string        | not null, indexed, unique | 
-| `address`           | string        | indexed, unique           |    
+| `address`           | string        | indexed                   |    
 | `phone_number`      | string        | not null, indexed, unique |  
 | `password_digest`   | string        | not null                  |
 | `session_token`     | string        | not null, indexed, unique |
+| `current_order`     | integer       |                           |
+| `provider`          | string        |                           |
+| `uid`               | string        |                           |
+| `name`              | string        |                           |
+| `image`             | text          |                           |
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
@@ -25,6 +30,9 @@
 | `description`       | text          |                           |  
 | `status`            | ENUM          | not null                  |
 | `coordinate`        | point         | not null, indexed         |
+| `rating`            | decimal       | not null                  |  
+| `description`       | integer       | not null                  |  
+| `price_rating`      | text          |                           |  
 | `created_at`        | datetime      | not null                  |  
 | `updated_at`        | datetime      | not null                  |
 
@@ -53,9 +61,8 @@
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
 | `title`             | string        | not null                       |
-| `items`              | json          | not null                       |
 | `rank`              | integer       | not null                       |
-| `store_id`     | integer       | not null, indexed, foreign key |
+| `store_id`          | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
@@ -83,6 +90,7 @@
 | :-------------      |:-------------:| :-----                         |
 | `id`                | integer       | not null, primary key          |
 | `name`              | string        | not null, indexed              |
+| `description`       | text          |                                |
 | `price`             | float         | not null                       |
 | `store_id`          | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |  
