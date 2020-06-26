@@ -1,82 +1,91 @@
 ```javascript {
- entities: {
-   stores: {
-     1: {
-       id: 1,
-       name: 'Wok & Go',
-       address: '2700 24th St, San Francisco, CA 94110',
-       hours: 'LUNCH Monday - Friday 11:30AM - 2:30PM, DINNER Monday - Wednesday 5:30PM-10:00PM, Thursday 5:30PM- 
-       11:00PM, Friday & Saturday 5:00PM-11:30PM, Sunday 5:00PM-10:00PM',
-       description: 'Humble eatery serving traditional Chinese cuisine.',
-       status: active,
-       coordinate: (37.780079, -122.420158)
-     }
-   },
-   carts: { 
-     1: {
-       id: 1,
-       contents: {
-           'Salt & Pepper Wings': [2, 2500],
-           'Century Egg Porridge': [1, 675],
-           'Peking Duck': [1, 3000]
-       },
-       status: pending,
-       customerId: 1,
-       storeId: 1
-       body: 'It is my restaurant, food is perfect!  However, I might have to fire some waiters...'
-     }
-   },
-   menus: {
-     1: {
-       id: 1,
-       title: 'Popular Items',
-       items: {
-           'Salt & Pepper Wings': ['Awesome salt & pepper wings. Perfect with sodypops.', 1250,],
-           'Century Egg Porridge': ['Nourishing for the soul. Guaranteed to make you code better.', 675],
-           'Peking Duck': ['Thin slices of tender, roasted duck meat', 3000]
-       },
-       rank: 2,
-       storeId: 1
-     }
-   },
-   items: {
-     1: {
-       id: 1,
-       name: 'Salt & Pepper Wings',
-       price: 1250,
-       storeId: 1
-     }
-   },
-   categories: {
-     1: {
-       id: 1,
-       categoryTitle: 'Chinese'
-     }
-   },
-   reviews: {
-     1: {
-       id: 1,
-       userId: 2,
-       storeId: 1,
-       rating: 3,
-       content: 'This place is ALRIGHT, my wife makes it better.'
-     }
-   }
-  },
-  ui: {
-  loading: true/false
-  },
-  errors: {
-      login: ["Unable to log in with provided credentials."],
-  },
-  session: {
-      currentUser: {
-        id: 2,
-        fname: 'Glen',
-        lname: 'Park',
-        email: 'gpark@gmail.com',
-        phone_number: '9494238483',
-        address: '4321 Cool St., San Francisco 94110'
-     },
+  entities: {
+    stores: {
+      1: {
+        id: 1,
+        name: 'Wok & Go',
+        address: '2700 24th St, San Francisco, CA 94110',
+        hours: 'LUNCH Monday - Friday 11:30AM - 2:30PM, DINNER Monday - Wednesday 5:30PM-10:00PM, Thursday 5:30PM- 
+        11:00PM, Friday & Saturday 5:00PM-11:30PM, Sunday 5:00PM-10:00PM',
+        description: 'Humble eatery serving traditional Chinese cuisine.',
+        status: active,
+        coordinate: {x: 37.7531, y: -122.4066},
+        rating: 4.7,
+        rating_count: 315,
+        price_rating: '$'
+      }
+    },
+    cart: { 
+      contents: {
+        1: {
+          id: 1,
+          name: "Salt & Pepper Wings",
+          description: "Salt and pepper chicken wings are fried to a crunchy golden brown and then tossed in a garlic, red chili, white and black pepper mixture, that makes them flavorful and addictive.",
+          photoURL: "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bd0b7f11091251f1e27091f89b0f7c01b4ef4745/WokGo.jpg",
+          price: "10.99",
+          quantity: "1"
+        }
+      },
+      customerId: 4,
+      id: 1,
+      storeId, 17
+    },
+    cartStore: {
+      17: {
+        id: 17,
+        name: "Wok & Go"
+        address: "2700 24th St, San Francisco, CA 94110",
+        coordinate: {x: 37.7531, y: -122.4066},
+        filters: ["Asian", "Fast Food", "Chinese],
+        hours: ["10:00AM - 11:00PM"],
+        photoUrls: ["/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bd0b7f11091251f1e27091f89b0f7c01b4ef4745/WokGo.jpg", "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bd0b7f11091251f1e27091f89b0f7c01b4ef4745/WokGo.jpg"]
+      }
+    },
+    filters: {
+      22: {
+        id: 22,
+        filterTitle: "Convenience",
+        photoURL: "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ2dCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8b2d1cebfee84a8ff588e89a49adce6ba660274a/Convenience.jpg"
+      }
+    },
+
+    menus: {
+      1: {
+        title: 'Popular Items',
+        itemIds: [195]
+      }
+    },
+    items: {
+      195: {
+        name: "Salt & Pepper Chicken Wings",
+        description: "Salt and pepper chicken wings are fried to a crunchy golden brown and then tossed in a garlic, red chili, white and black pepper mixture, that makes them flavorful and addictive.",
+        price: 10.99,
+        photoUrl: "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bd0b7f11091251f1e27091f89b0f7c01b4ef4745/WokGo.jpg"
+      }
+    },
+    modalItem: {
+      name: "Salt & Pepper Chicken Wings",
+        description: "Salt and pepper chicken wings are fried to a crunchy golden brown and then tossed in a garlic, red chili, white and black pepper mixture, that makes them flavorful and addictive.",
+        price: 10.99,
+        photoUrl: "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bd0b7f11091251f1e27091f89b0f7c01b4ef4745/WokGo.jpg"
+    }
+    },
+    ui: {
+      modal: true
+    },
+    errors: {
+        session: [],
+        store: []
+    },
+    session: {
+        currentUser: {
+          id: 2,
+          fname: 'Glen',
+          lname: 'Park',
+          email: 'gpark@gmail.com',
+          phone_number: '9494238483',
+          address: '4321 Cool St., San Francisco 94110',
+          currentOrder: 1,
+      },
+    }
   }
-}
