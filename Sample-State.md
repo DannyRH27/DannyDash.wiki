@@ -48,7 +48,6 @@
         photoURL: "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ2dCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8b2d1cebfee84a8ff588e89a49adce6ba660274a/Convenience.jpg"
       }
     },
-
     menus: {
       1: {
         title: 'Popular Items',
