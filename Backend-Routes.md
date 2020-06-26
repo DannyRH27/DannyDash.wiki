@@ -23,14 +23,16 @@
 
 ### `stores`
 
-+ `GET /api/stores` return relevant stores (filtered by data/params)
++ `GET /api/stores` return relevant stores 
 + `GET /api/stores/:id` retrieve specific store information
++ `GET /api/stores/search` retrieve stores by search query strings
++ `GET /api/stores/filter` retrieve stores by filter parameters
+### `orders`
 
-### `reviews`
-
-+ `GET /api/store/:store_id/reviews/` return store's reviews
-+ `POST /api/store/:store_id/reviews/` create store review
-+ `PATCH /api/store/:store_id/reviews/:review_id` update store review
-+ `DELETE /api/store/:store_id/reviews/:review_id` delete store review
++ `GET /api/orders` return current user's orders
++ `POST /api/orders` create new order
++ `GET /api/order` return current user's specific order information
++ `PATCH /api/order/:orderId` update order
++ `DELETE /api/order:orderId` delete order
 
 
