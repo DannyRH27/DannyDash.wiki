@@ -1,4 +1,6 @@
 # **Welcome to the DannyDash wiki!**
+
+## Here is a link to the live site: <a href="https://dannydash.herokuapp.com/" target="_blank">DannyDash!</a>
 ## **DannyDash Design Documents:**
 
 ## **1. [MVP List](https://github.com/DannyRH27/DannyDash/wiki/MVP-List)**
